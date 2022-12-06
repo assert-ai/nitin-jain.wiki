@@ -1,0 +1,3 @@
+Are you looking for a company to provide you with services for [**AI in sports applications**](https://www.assertai.com/sports/)? Then we are here for you. Teams can use AI to create strategies, execute action plans, and play to their strengths. We are the top choice for all of your AI needs.
+
+[![](https://www.assertai.com/wp-content/uploads/2022/08/ai-sports.jpg)](https://www.assertai.com/sports/)
