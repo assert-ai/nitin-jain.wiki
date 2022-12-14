@@ -1,0 +1,3 @@
+Utilize the power of [**computer vision in healthcare**](https://www.assertai.com/healthcare/) when you work with us. We provide artificial intelligence services for predictive maintenance and compliance with a safe working environment by deploying analytics and alerts based on AI for detecting safety gear, PPE, and appropriate equipment.
+
+[![](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/static/optimized/rev-7d44280/wp-content/uploads/2022/07/lab.jpg)](https://www.assertai.com/healthcare/)
