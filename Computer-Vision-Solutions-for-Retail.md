@@ -1,0 +1,3 @@
+Assert AI takes great pride in being a leading provider of [**computer vision solutions for the retail**](https://www.assertai.com/retail/) sector. We offer scalable and goal-oriented AI solutions to assist our clients in generating significant gains in productivity and fact-based decision-making. Get in touch with our staff for further information.
+
+[![image](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/static/optimized/rev-7d44280/wp-content/uploads/2022/07/retail.jpg)](https://www.assertai.com/retail/)
