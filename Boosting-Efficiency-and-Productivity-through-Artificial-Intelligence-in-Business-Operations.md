@@ -30,7 +30,7 @@ AI can also improve decision making by providing insights and recommendations ba
 
 AI can also analyze market trends and provide insights into changes in the market, which can help businesses to anticipate changes and adapt quickly to new challenges.
 
-**So, what are some examples of AI in action? Let's take a look at a few: **
+**So, what are some examples of AI in action? Let's take a look at a few:**
 
 Amazon - Amazon uses AI to recommend products to customers based on their browsing and purchase history. This not only improves the customer experience but also increases sales by promoting personalized products. 
 
