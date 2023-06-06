@@ -1,3 +1,3 @@
-Do you require the top [**computer vision applications in the manufacturing**](https://www.assertai.com/manufacturing/) sector? The greatest place for you to begin is with us, then. We operate with a customer-centric mindset, provide services, and carry out tasks in a way that offers our clients the greatest options.
+Do you require the top [**computer vision applications in the manufacturing**](https://www.assertai.com/ai-in-manufacturing/) sector? The greatest place for you to begin is with us, then. We operate with a customer-centric mindset, provide services, and carry out tasks in a way that offers our clients the greatest options.
 
-[![](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/static/optimized/rev-7d44280/wp-content/uploads/2022/07/safety_1x.jpg)](https://www.assertai.com/manufacturing/)
+[![](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/static/optimized/rev-7d44280/wp-content/uploads/2022/07/safety_1x.jpg)](https://www.assertai.com/ai-in-manufacturing/)
