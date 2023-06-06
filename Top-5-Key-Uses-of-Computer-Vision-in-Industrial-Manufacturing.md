@@ -1,10 +1,10 @@
-[![](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/static/optimized/rev-7d44280/wp-content/uploads/2022/07/safety_1x.jpg)](https://www.assertai.com/manufacturing/)
+[![](https://cdn-hiplp.nitrocdn.com/uDjJtzgQGuzUDayxSmTZmLnjDcMHsDkI/assets/images/optimized/rev-8e06298/wp-content/uploads/2022/07/safety_1x-515x644.jpg)](https://www.assertai.com/ai-in-manufacturing/)
 
 The manufacturing process is being revolutionized by computer vision, specifically, and its intelligent automation solutions. As part of Industry 4.0, the upcoming manufacturing revolution, the manufacturing sector has been using a variety of automation technologies. The manufacturing sector is implementing a variety of cutting-edge technologies as part of industrial automation to revolutionize the way products are created, including artificial intelligence (AI), machine learning (ML), the internet of things (IoT), computer vision, robotics, and more.
 
 **How Computer Vision Applications Provide Assistance to Industrial Manufacturing**
 
-The modernization of the industrial manufacturing has seen the need for [**Computer Vision Applications in Manufacturing**](https://www.assertai.com/manufacturing/) which provides Computer Vision Solutions for Manufacturing.
+The modernization of the industrial manufacturing has seen the need for [**Computer Vision Applications in Manufacturing**](https://www.assertai.com/ai-in-manufacturing/) which provides Computer Vision Solutions for Manufacturing.
 
 Let’s see how it provides assistance:
 
