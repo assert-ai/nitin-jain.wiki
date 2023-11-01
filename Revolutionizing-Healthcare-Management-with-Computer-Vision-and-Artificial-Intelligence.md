@@ -1,4 +1,4 @@
-_**Summary:_
+_**Summary:**_
 _**The combination of Computer Vision in Healthcare and Artificial Intelligence in Healthcare Management is revolutionizing the industry by improving diagnosis, patient care, and healthcare operations. As these technologies continue to evolve, we can expect even more innovative applications and use cases that will further enhance the quality and accessibility of healthcare worldwide. The future of healthcare is indeed brighter, thanks to these transformative technologies.**_
 
 [![image](https://www.assertai.com/wp-content/uploads/2022/07/lab.jpg)](https://www.assertai.com/ai-in-healthcare/)
