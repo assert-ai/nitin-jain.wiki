@@ -1,0 +1,3 @@
+Are you looking for [**computer vision for security**](https://www.assertai.com/smart-city/) services? Then we are the one for you. We create specialized solutions for intrusion detection, line detection, crowd formation, entry/exit limitation, detecting movement in forbidden zones, and vehicle seal detection. We provide security that leaves no space for error.
+
+[![](https://www.assertai.com/wp-content/uploads/2022/08/smartcity.jpg)](https://www.assertai.com/smart-city/)
