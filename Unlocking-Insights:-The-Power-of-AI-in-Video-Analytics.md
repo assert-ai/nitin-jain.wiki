@@ -1,5 +1,4 @@
-_**Summary: Unlock the transformative power of AI in video analytics as it revolutionizes industries, enhances security, and optimizes operations, paving the way for a data-driven future._
-_**_
+_**Summary: Unlock the transformative power of AI in video analytics as it revolutionizes industries, enhances security, and optimizes operations, paving the way for a data-driven future.**_
 
 ![image](https://github.com/assert-ai/nitin-jain/assets/119935351/d0a41ca2-6ae9-4dd6-ae90-41c890b06624)
 
@@ -11,7 +10,7 @@ Have you ever wondered how businesses harness the potential of video footage bey
 
 Video analytics is the process of analysing video content using algorithms to extract valuable information and insights. It goes beyond traditional surveillance by interpreting video data to derive meaningful conclusions, enabling proactive decision-making and automation. 
 
-**Types of Analytics: **
+**Types of Analytics:**
 
 **Behavioural Analytics:** Tracks customer behaviour in retail stores, analysing movements, dwell times, and interactions with products.
 
