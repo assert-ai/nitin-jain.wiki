@@ -4,6 +4,8 @@ _**Summary: In summary, computer vision is transforming warehouse automation by 
 
 In the world of [**warehouse automation**](https://www.assertai.com/warehousing/), technological advancements have ushered in a new era of efficiency and accuracy. At the forefront of these innovations is computer vision, a technology that’s rapidly transforming warehouse operations. [**Warehouse automation technology to boost efficiency**](https://www.assertai.com/), powered by computer vision, is revolutionising the industry, streamlining processes, and boosting productivity like never before.
 
+https://www.assertai.com/wp-content/uploads/2024/03/warehouse-ai.jpg
+
 **Introduction**
 
 Warehouse automation is transforming the logistics landscape, offering unprecedented efficiency and accuracy. One of the most significant advancements in this field is the integration of computer vision solutions. This cutting-edge technology is reshaping how warehouses operate, providing real-time data, reducing errors, and optimising overall productivity. By enabling machines to interpret and understand visual information, computer vision is enhancing warehouse automation in remarkable ways. 
