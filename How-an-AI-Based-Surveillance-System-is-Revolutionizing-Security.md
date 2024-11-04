@@ -4,7 +4,7 @@ https://img.freepik.com/premium-photo/female-worker-with-injured-leg-floor-after
 
 **Introduction**
 
-Do you want a surveillance system that doesn’t just watch but understands, analyses, and alerts in real-time. An [**AI Based Surveillance **System](https://www.assertai.com/solutions/) is transforming security by detecting unusual activities with precision, making it a critical tool for everything from retail to public spaces. In this article, we’ll explore how this groundbreaking technology is shaping the future of surveillance, with real-world examples and the latest insights. 
+Do you want a surveillance system that doesn’t just watch but understands, analyses, and alerts in real-time. An [**AI Based Surveillance System**](https://www.assertai.com/solutions/) is transforming security by detecting unusual activities with precision, making it a critical tool for everything from retail to public spaces. In this article, we’ll explore how this groundbreaking technology is shaping the future of surveillance, with real-world examples and the latest insights. 
 
 **Smart Detection with AI: The Future of Security**
 
