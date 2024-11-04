@@ -1,6 +1,6 @@
 _**Article Summary: Explore how an AI Based Surveillance System enhances security through intelligent threat detection, reduced false alarms, and optimized response times across various sectors.**_
 
-https://img.freepik.com/premium-photo/female-worker-with-injured-leg-floor-after-workplace-accident-warehouse_625516-3190.jpg
+![](https://img.freepik.com/premium-photo/female-worker-with-injured-leg-floor-after-workplace-accident-warehouse_625516-3190.jpg)
 
 **Introduction**
 
