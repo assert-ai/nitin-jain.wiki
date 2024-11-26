@@ -8,7 +8,7 @@ The logistics and warehousing industries are undergoing a transformation, driven
 
 **Key Benefits of Artificial Intelligence in Warehouse Management**
 
-*** Increased Efficiency:** AI algorithms streamline complex processes, such as order fulfilment and inventory tracking. For instance, AI-driven robots can pick orders more quickly than human workers, reducing labour costs and increasing throughput.
+* **Increased Efficiency:** AI algorithms streamline complex processes, such as order fulfilment and inventory tracking. For instance, AI-driven robots can pick orders more quickly than human workers, reducing labour costs and increasing throughput.
 
 * **Cost Reduction:** Automating manual tasks with AI reduces the need for large teams of workers, cutting down on operational costs. AI’s ability to forecast demand also helps reduce warehousing costs, such as overstocking and stockouts, which can be costly to rectify.
 
