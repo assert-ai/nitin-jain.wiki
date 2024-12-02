@@ -27,7 +27,8 @@ Benefits include:
 * **Real-Time Tracking:** Sensors and AI algorithms enable real-time tracking of inventory, reducing errors associated with manual counting and improving stock visibility.
 
 * **Inventory Forecasting:** Machine learning can predict demand and adjust inventory levels automatically, helping avoid overstocking and understocking.
-A study found that AI can reduce inventory errors by up to 60% in warehouses, significantly improving operational efficiency and reducing the likelihood of stockouts. 
+
+A study found that **AI can reduce inventory errors by up to 60%** in warehouses, significantly improving operational efficiency and reducing the likelihood of stockouts. 
 
 **Conclusion:**
 
